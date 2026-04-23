@@ -1,0 +1,45 @@
+.cards-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:repeat(3,1fr);
+    gap: 24px;
+    padding: 24px;
+}
+.card {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 24px;
+    border-radius: 21px;
+    gap: 8em;
+    text-align: center;
+    border: 1px solid #000000;
+    box-shadow: 0px 10px 15px  rgba(0, 0, 0, 15);
+}
+
+.card-left{
+    
+    display: flex;
+    flex-direction: column;
+     gap: 8em;
+    }
+.card-title {
+    
+    white-space: pre-line;
+ 
+    font-weight: 150;
+    min-height: 30px;
+    min-width: 150px;
+    font-size: 23px;
+    padding:  4px;
+    border-radius: 10px;
+    font-family: 'Poppins', google sans-serif;
+}
+.card-link{
+    color: inherit;
+    font-family: 'Poppins', google sans-serif;
+    text-decoration: none;
+}
+
+ 
