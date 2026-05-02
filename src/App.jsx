@@ -1,7 +1,7 @@
 import React from 'react'
-import Nav_bar from './nav-bar.jsx' 
+import Nav_bar from './nav-bar/nav-bar.jsx' 
 import  Header from './header.jsx'
-import Cards from './cards/Index_card.jsx'
+import Cards from './cards/cardcomponent.jsx'
 const App = () => {
   return (
 

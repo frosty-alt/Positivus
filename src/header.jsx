@@ -2,8 +2,8 @@ import React from 'react'
 import './header.css';
 import Illustration from './assets/Illustration.svg';
 import logotypes from './assets/logotypes.svg';
-
-const Header = () => {
+import Button from './button.jsx';
+const Header = (text,className) => {
   return (
     <div className='main-head'>
 
@@ -21,7 +21,8 @@ const Header = () => {
             services including SEO, PPC, social media marketing,
             and content creation.
           </p>
-          <button className='header-button'>Book a consultation</button>
+          <Button className='header-button'  text="Book a consultation" />
+        
         </header>
 
         <img className='Illustration' src={Illustration} alt="Illustration" />
